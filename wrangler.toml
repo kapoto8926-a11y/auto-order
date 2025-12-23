@@ -1,0 +1,9 @@
+name = "auto-order"
+main = "src/stock.js"
+compatibility_date = "2024-10-01"
+
+[vars]
+KINTONE_BASE_URL = "https://zzgbmu97vjz8.cybozu.com"
+KINTONE_STOCK_APP_ID = "79"
+KINTONE_ORDER_APP_ID = "80"
+KINTONE_MASTER_APP_ID = "78"

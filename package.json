@@ -1,0 +1,11 @@
+{
+  "name": "auto-order",
+  "version": "1.0.0",
+  "main": "src/stock.js",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {}
+}
